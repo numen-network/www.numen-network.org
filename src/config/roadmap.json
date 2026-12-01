@@ -1,0 +1,476 @@
+[
+  {
+    "title": "Origins & vision",
+    "items": [
+      {
+        "title": "3DPass research",
+        "date": "2019–2025",
+        "status": "completed",
+        "description": "The 3DPass project explored geometric identity and blockchain technology."
+      },
+      {
+        "title": "The Numen vision",
+        "date": "Early 2026",
+        "status": "completed",
+        "description": "Volunteers from the 3DPass community decided to create an independent network inspired by the original idea."
+      },
+      {
+        "title": "Core community formation",
+        "date": "Early 2026",
+        "status": "completed",
+        "description": "Early contributors came together around the new vision."
+      },
+      {
+        "title": "New scanning algorithm",
+        "date": "2026",
+        "status": "completed",
+        "description": "Complete redesign of the 3D scanning algorithm and development of the core protocol.",
+        "url": "https://github.com/numen-network/numen"
+      }
+    ]
+  },
+  {
+    "title": "Testnet & mainnet",
+    "items": [
+      {
+        "title": "Public testnet",
+        "date": "2026-07-19",
+        "status": "completed",
+        "description": "First public testnet software release.",
+        "url": "https://github.com/numen-network/numen/releases"
+      },
+      {
+        "title": "Testnet mining",
+        "date": "2026",
+        "status": "completed",
+        "description": "Testing geometric mining and verification."
+      },
+      {
+        "title": "Proof of Scan implementation",
+        "description": "Geometry-based block production.",
+        "status": "completed",
+        "date": null
+      },
+      {
+        "title": "GRANDPA finality",
+        "description": "Hybrid consensus finality.",
+        "status": "completed",
+        "date": null
+      },
+      {
+        "title": "EVM integration",
+        "description": "Ethereum-compatible smart contracts.",
+        "status": "completed",
+        "date": null
+      },
+      {
+        "title": "Mainnet node v1.0.0",
+        "date": "2026-09-13",
+        "status": "completed",
+        "description": "Production node software release.",
+        "url": "https://github.com/numen-network/numen/releases"
+      },
+      {
+        "title": "Mainnet launch",
+        "date": "2026-09-14",
+        "status": "completed",
+        "description": "Independent Layer 1 network goes live."
+      },
+      {
+        "title": "Mainnet mining begins",
+        "date": "2026-09-14",
+        "status": "completed",
+        "description": "Native NUMN block rewards and PoScan mining."
+      },
+      {
+        "title": "Technical whitepaper V1",
+        "date": "September 2026",
+        "status": "completed",
+        "description": "Technical architecture and monetary policy."
+      }
+    ]
+  },
+  {
+    "title": "Ecosystem development",
+    "items": [
+      {
+        "title": "spectral3d toolkit",
+        "date": null,
+        "status": "completed",
+        "description": "Geometric fingerprinting research and source code available.",
+        "url": "https://github.com/numen-network/spectral3d"
+      },
+      {
+        "title": "Web wallet",
+        "date": null,
+        "status": "completed",
+        "description": "Native wallet infrastructure.",
+        "url": "https://github.com/numen-network/wallet"
+      },
+      {
+        "title": "Block explorer",
+        "date": null,
+        "status": "completed",
+        "description": "Block and geometric mining records.",
+        "url": "https://github.com/numen-network/explorer"
+      },
+      {
+        "title": "CPU/GPU mining and pools",
+        "date": null,
+        "status": "completed",
+        "description": "Mining software and community mining infrastructure."
+      },
+      {
+        "title": "CoinGecko listing",
+        "date": "2026-10-01",
+        "status": "completed",
+        "description": "Public market tracking."
+      },
+      {
+        "title": "Geometry Intelligence",
+        "date": "November 2026",
+        "status": "development",
+        "description": "Geometry analysis and similarity search development.",
+        "url": "https://github.com/numen-network/numen-geometry-intelligence"
+      },
+      {
+        "title": "Windows Desktop Miner",
+        "date": "2026-11-24",
+        "status": "completed",
+        "description": "Desktop mining application.",
+        "url": "https://github.com/numen-network/numen-desktop-miner"
+      },
+      {
+        "title": "Uniswap trading",
+        "date": "2026-11-26",
+        "status": "completed",
+        "description": "NUMN/USDC decentralized trading on Base."
+      },
+      {
+        "title": "PoScan Live",
+        "date": "November 2026",
+        "status": "completed",
+        "description": "Live visualization of mined geometry. Development completed."
+      },
+      {
+        "title": "Mobile wallet",
+        "date": null,
+        "status": "completed",
+        "description": "Mobile wallet source and development. Development completed.",
+        "url": "https://github.com/numen-network/mobilewallet"
+      },
+      {
+        "title": "Numen DEX",
+        "description": "Decentralized exchange infrastructure developed.",
+        "status": "completed",
+        "date": null
+      },
+      {
+        "title": "Hyperlane bridge infrastructure",
+        "description": "Cross-chain messaging and asset transfer infrastructure developed.",
+        "status": "completed",
+        "date": null
+      }
+    ]
+  },
+  {
+    "title": "Protocol evolution",
+    "items": [
+      {
+        "title": "Official documentation",
+        "description": "Comprehensive network and developer documentation published.",
+        "status": "completed",
+        "date": null
+      },
+      {
+        "title": "Technical whitepaper V2",
+        "date": null,
+        "status": "development",
+        "description": "Updated technical documentation."
+      },
+      {
+        "title": "Tokenomics redesign",
+        "description": "Transition toward a mining-based monetary model.",
+        "status": "development",
+        "date": null
+      },
+      {
+        "title": "Treasury token burn",
+        "description": "Permanently burn remaining treasury tokens.",
+        "status": "development",
+        "date": null
+      },
+      {
+        "title": "100% mining-based future issuance",
+        "description": "Transition future issuance to a mining-based model.",
+        "status": "development",
+        "date": null
+      },
+      {
+        "title": "Validator onboarding guide",
+        "description": "Public validator management guide published; seats remain invitation-based.",
+        "status": "completed",
+        "date": null
+      },
+      {
+        "title": "Removal of Prime authority",
+        "description": "Completely remove privileged Prime authority.",
+        "status": "upcoming",
+        "date": null
+      },
+      {
+        "title": "Numen Mobile DEX",
+        "description": "Develop a mobile decentralized trading interface.",
+        "status": "upcoming",
+        "date": null
+      }
+    ]
+  },
+  {
+    "title": "Geometric identity",
+    "items": [
+      {
+        "title": "Public 3D object registry",
+        "date": null,
+        "status": "upcoming",
+        "description": "Public object registration and verification."
+      },
+      {
+        "title": "Geometric identity verification",
+        "description": "Verify registered geometric identities.",
+        "status": "upcoming",
+        "date": null
+      },
+      {
+        "title": "Geometry similarity search",
+        "description": "Identify similar geometric models.",
+        "status": "development",
+        "date": null
+      },
+      {
+        "title": "Public geometry API",
+        "description": "Developer access to geometric analysis.",
+        "status": "development",
+        "date": null
+      },
+      {
+        "title": "Object provenance",
+        "description": "Verifiable registration and ownership history.",
+        "status": "upcoming",
+        "date": null
+      },
+      {
+        "title": "Object authentication SDK",
+        "description": "Developer tools for geometric authentication.",
+        "status": "planned",
+        "date": null
+      }
+    ]
+  },
+  {
+    "title": "Object tokenization",
+    "items": [
+      {
+        "title": "Object tokenization",
+        "date": null,
+        "status": "planned",
+        "description": "Programmable object-linked assets and issuance."
+      },
+      {
+        "title": "Object asset markets",
+        "date": null,
+        "status": "planned",
+        "description": "Ownership records and decentralized markets."
+      },
+      {
+        "title": "Numen object asset standard",
+        "description": "Standardized framework for geometric assets.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Object asset management",
+        "description": "Issuance, transfer and management of object-linked assets.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Web wallet integration",
+        "description": "Support registered and tokenized objects.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Mobile wallet integration",
+        "description": "Mobile object registration and asset management.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Object liquidity pools",
+        "description": "Trading pairs for object-linked tokens.",
+        "status": "planned",
+        "date": null
+      }
+    ]
+  },
+  {
+    "title": "Cross-chain expansion",
+    "items": [
+      {
+        "title": "Hyperlane bridge infrastructure",
+        "description": "Cross-chain infrastructure established.",
+        "status": "completed",
+        "date": null
+      },
+      {
+        "title": "Base bridge",
+        "date": "2026-11-26",
+        "status": "completed",
+        "description": "First cross-chain bridge for NUMN."
+      },
+      {
+        "title": "Ethereum bridge",
+        "date": null,
+        "status": "planned",
+        "description": "Extend native NUMN interoperability to Ethereum."
+      },
+      {
+        "title": "BNB Smart Chain bridge",
+        "date": null,
+        "status": "planned",
+        "description": "Extend interoperability to BSC."
+      },
+      {
+        "title": "Solana bridge",
+        "date": null,
+        "status": "planned",
+        "description": "Extend interoperability to Solana."
+      },
+      {
+        "title": "Cross-chain object assets",
+        "date": null,
+        "status": "planned",
+        "description": "Interoperable geometric asset infrastructure."
+      },
+      {
+        "title": "Cross-chain stablecoin integration",
+        "description": "Stablecoin accessibility across networks.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Cross-chain object verification",
+        "description": "Verify geometric identities across networks.",
+        "status": "planned",
+        "date": null
+      }
+    ]
+  },
+  {
+    "title": "Security & decentralization",
+    "items": [
+      {
+        "title": "Permissionless validator participation",
+        "description": "Broaden independent validator participation.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Independent RPC providers",
+        "description": "Community-operated network access.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Distributed network infrastructure",
+        "description": "Independent explorers, indexers and archive nodes.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Protocol security audits",
+        "description": "Independent security assessments.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Mining algorithm optimization",
+        "description": "Continuous PoScan performance improvements.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Network monitoring & telemetry",
+        "description": "Public network health monitoring.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Decentralized protocol upgrades",
+        "description": "Community-governed network evolution.",
+        "status": "planned",
+        "date": null
+      }
+    ]
+  },
+  {
+    "title": "Real-world adoption",
+    "items": [
+      {
+        "title": "Open 3D model repository",
+        "description": "Public access to verifiable geometric models.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "AI geometry integration",
+        "description": "Geometry intelligence for AI applications.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "3D printing integration",
+        "description": "Verification and licensing of printable models.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Digital twins",
+        "description": "Verifiable digital representations of physical objects.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Manufacturing & industrial applications",
+        "description": "Geometric identification in industrial workflows.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Robotics & machine vision",
+        "description": "Geometric recognition for autonomous systems.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Intellectual property protection",
+        "description": "Geometric provenance and rights management.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Real-world asset tokenization",
+        "description": "Connect physical objects with programmable assets.",
+        "status": "planned",
+        "date": null
+      },
+      {
+        "title": "Open geometric identity standards",
+        "description": "Interoperable geometric identification standards.",
+        "status": "planned",
+        "date": null
+      }
+    ]
+  }
+]

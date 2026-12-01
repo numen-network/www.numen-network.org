@@ -1,1 +1,0 @@
-pageRegistry["/apps/metamask"] = () => appsMetaMask();

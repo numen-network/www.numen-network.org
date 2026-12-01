@@ -1,0 +1,1 @@
+pageRegistry["/mining"] = () => miningReadmePage();

@@ -1,39 +1,58 @@
-# Numen Network Website 1.0
+# Numen Network Website
 
-Official-style community website for Numen Network. English-only content.
+Version 2.88.0 — English-language static website.
 
-## Run locally
+## Development
 
-Requirements: Node.js 18 or newer. No npm dependencies required.
+Requires Node.js 18 or later. No npm dependencies are required.
 
-```bash
+```sh
 npm run check
 npm run build
 npm run dev
 ```
 
-Open the local address printed by the server. Publish the **dist/** directory to a static host. `npm run build` regenerates all pages.
+Open http://localhost:4173. Deploy the generated `dist/` directory, replacing the previous deployment rather than merging old files into it.
 
-## Maintain
+## Source structure
 
-- `src/styles/site.css`: **single consolidated stylesheet**. Its original sections are marked by comment headings; new shared overrides are at the bottom.
-- `src/config/navigation.js`: header/footer menu labels and URLs.
-- `src/config/network.js`: network settings, official links, team and roadmap.
-- `src/config/pages.js` and `src/config/learn.js`: content and educational pages.
-- `src/pages/home.js`: homepage layout and sections.
-- `src/main.js`: site shell, header behavior, route rendering, CTA HTML and theme toggle.
-- `src/features/poscan/asteroid.js`: educational animation (not a live miner or physical-object verifier).
-- `scripts/build.mjs`: static prerendering, sitemap and SEO metadata.
+- `src/main.js`: shared shell, navigation, theme and page mounting.
+- `src/pages/shared/route-manifest.json`: active page modules and styles.
+- `src/pages/shared/network.js`: network configuration and official links.
+- `src/pages/shared/pages.js`: page metadata.
+- `src/pages/shared/market-trackers.js`: market tracker links and logos.
+- `src/config/roadmap.json`: editable roadmap milestones and statuses.
+- `src/pages/`: active page templates and styles.
+- `src/features/poscan/`: live geometry and educational visualization modules.
+- `src/styles/`: shared styles used by the build.
+- `public/whitepaper.pdf`: original technical whitepaper.
+- `public/whitepaper/read/`: accessible HTML reader for the original whitepaper.
+- `scripts/build.mjs`: static build, page metadata and sitemap generation.
 
-## Design / product safeguards
+## Verification
 
-- Hero CTAs: Create Wallet → Start Mining → Buy NUMN. Labels are escaped; arrows are separate HTML nodes.
-- Desktop header supports hover and click, Escape and outside click; mobile navigation uses native `<details>`.
-- No search field, locale selector or FAQ navigation item.
-- PoScan computes deterministic protocol-generated asteroids. It does **not** scan or certify real-world objects.
-- Tokenization use cases are proposals, not deployed products or guaranteed legal ownership.
-- Wallet security: never share seed phrases.
+```sh
+npm run check
+npm run build
+node --check dist/assets/app.js
+node tests/live-asteroid.mjs
+node tests/finality-meter.mjs
+```
 
-## Release checks
+Live network availability, browser rendering and responsive behavior require separate verification. The original whitepaper is retained as a historical technical document. Future protocol changes should be documented separately.
 
-Run `npm run check && npm run build`. Test the generated site at 320, 375, 768, 1280 and 1440 px in Chrome and Firefox; verify dropdown hover/click, mobile menu, keyboard focus, all CTAs, theme switching, and external links. A successful build does not replace real browser/device testing.
+## Release 2.84
+
+English only. Removed the language selector, partial dictionaries, RTL overrides and localized route generation. Browser translation is permitted. Existing market tracker animation and PoScan Live are retained. Deploy a clean dist directory; old localized URLs are no longer generated.
+
+## v2.87 — Documentation alignment
+Updated About, Mining, Build, Objects, API and validator guide roadmap status using the supplied docs-numen-master English source. Object registration remains planned; live endpoints and validator admission were not independently verified.
+
+## v2.87 release checks
+- Official documentation marked completed; Docs precedes API in both menus.
+- Mobile CSS safeguards for narrow screens, touch targets, API cards, footer and PoScan Live controls.
+- Source and bundled JavaScript syntax, build, asteroid fixture, finality tests and 80 local HTML references passed.
+- Browser navigation was blocked by the environment (ERR_BLOCKED_BY_ADMINISTRATOR). Responsive rendering, touch interaction, live RPC and physical-device checks remain unverified. Publish `dist/` only after staging verification.
+
+## 2.88
+Developer API reference links redesigned as responsive cards; redundant paragraph removed.
