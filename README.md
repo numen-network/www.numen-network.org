@@ -1,6 +1,6 @@
 # Numen Network Website
 
-Version 2.88.0 — English-language static website.
+Version 3.0.1 — English-language static website.
 
 ## Development
 
