@@ -86,3 +86,9 @@ html[data-theme="dark"] body .numen-v2 .cta-row a.btn.btn-primary span {
   color: #202124 !important;
   -webkit-text-fill-color: #202124 !important;
 }
+
+/* Keep the expanded tracker belt moving at a readable speed. */
+.tracker-belt{animation-duration:80s}
+
+/* Consistent visual scale for the home tracker strip. */
+.v2-track .tracker-wordmark img{width:auto;height:36px;max-width:190px;padding:2px;box-sizing:content-box;object-fit:contain}.v2-track .market-brand{width:34px;height:34px}.v2-track .tracker-group>a,.v2-track .tracker-group>.v2-pending{min-height:52px}.v2-track .tracker-belt{animation-duration:44s}

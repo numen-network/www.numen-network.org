@@ -186,8 +186,60 @@ export function liveMiningMarkup(){return `<div class="v2-art v26-art"><div clas
 export function home(){return `<main id="main-content" class="numen-v2">
 <section class="v2-split container v2-hero"><div class="v2-copy"><h1>A New Shape of<br class="v2-title-break"> Blockchain.</h1><p>Where geometry meets decentralized consensus.</p><div class="cta-row">${homeCTA('Start Mining','/mining',true)}${homeCTA('Get a Wallet','/numn')}${homeCTA('Buy NUMN','/numn')}</div></div>${liveMiningMarkup()}</section>
 <section class="v2-split container v2-second"><div class="v2-copy"><h2>Scan. Verify. Tokenize.</h2><p>From 3D geometry to digital assets.</p><p>Explore Numen’s vision for geometric identity: registering and verifying physical scans and digital 3D models, and linking them to tokenized assets and decentralized markets. Physical authenticity requires independent evidence.</p><div class="cta-row">${homeCTA('Object Tokenization','/objects',true)}${homeCTA('Build with 3D','/build')}</div></div><div class="v2-art">${geometryDemoMarkup()}</div></section>
-<section class="v2-track container" aria-label="Market trackers"><div class="tracker-window"><div class="tracker-belt"><div class="tracker-group">${homeMarketTrackers.map(([name,desc,url])=>url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${marketLogo(name)}<span>${esc(name)}</span></a>`:`<span class="v2-pending">${homePendingTracker(name)}</span>`).join('')}</div><div class="tracker-group" aria-hidden="true">${homeMarketTrackers.map(([name,desc,url])=>url?`<a tabindex="-1" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${marketLogo(name)}<span>${esc(name)}</span></a>`:`<span class="v2-pending">${homePendingTracker(name)}</span>`).join('')}</div></div></div></section></main>`}
+<section class="v2-track container" aria-label="Market trackers"><div class="tracker-window"><div class="tracker-belt"><div class="tracker-group">${homeMarketTrackers.map(([name,desc,url])=>url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${homeActiveTracker(name)}</a>`:`<span class="v2-pending">${homePendingTracker(name)}</span>`).join('')}</div><div class="tracker-group" aria-hidden="true">${homeMarketTrackers.map(([name,desc,url])=>url?`<a tabindex="-1" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${homeActiveTracker(name)}</a>`:`<span class="v2-pending">${homePendingTracker(name)}</span>`).join('')}</div></div></div></section></main>`}
 
-const homeMarketTrackers = [...marketTrackers, ["CoinCodex", "Listing link pending", null]];
-const homeWordmarks = {"CoinCodex": "/assets/coincodex-wordmark.png"};
+const homeMarketTrackers = [
+  [
+    "CoinMarketCap",
+    "DexScan",
+    "https://dex.coinmarketcap.com/token/base/0xc947c4c1aa52d1651cee45d63c7f08aaa140adf3/"
+  ],
+  [
+    "CoinGecko",
+    "Market information",
+    network.coingecko
+  ],
+  [
+    "DefiLlama",
+    "NUMN information",
+    "https://defillama.com/token/NUMN#token-overview"
+  ],
+  [
+    "DEX Screener",
+    "NUMN information",
+    "https://dexscreener.com/base/0x5602e17d192cd9ec52b839c1f8a32f29f55ee4b1"
+  ],
+  [
+    "CryptoRank",
+    "Listing link pending",
+    null
+  ],
+  [
+    "DEXTools",
+    "NUMN/USDC on Base",
+    "https://www.dextools.io/app/base/pair-explorer/0x81fc60b77e91699001fbb45265774ffc1767806d"
+  ],
+  [
+    "GeckoTerminal",
+    "NUMN/USDC on Base",
+    "https://www.geckoterminal.com/base/pools/0x81fc60b77e91699001fbb45265774ffc1767806d"
+  ],
+  [
+    "ChainList",
+    "NUMN information",
+    "https://chainlist.org/chain/32026"
+  ],
+  [
+    "MiningPoolStats",
+    "NUMN information",
+    "https://miningpoolstats.stream/numen"
+  ],
+  [
+    "minerstat",
+    "NUMN information",
+    "https://minerstat.com/coin/numn"
+  ]
+];
+const homeWordmarks = {"DefiLlama": "/assets/trackers/defillama.webp", "DEX Screener": "/assets/trackers/dex-screener.webp", "CryptoRank": "/assets/trackers/cryptorank.webp", "ChainList": "/assets/trackers/chainlist.webp", "MiningPoolStats": "/assets/trackers/miningpoolstats.webp", "minerstat": "/assets/trackers/minerstat.webp"};
+function homeActiveTracker(name){return homeWordmarks[name]?`<span class="tracker-wordmark"><img src="${homeWordmarks[name]}" alt="${esc(name)}" loading="lazy" decoding="async"></span>`:`${marketLogo(name)}<span>${esc(name)}</span>`;}
 function homePendingTracker(name){return homeWordmarks[name]?`<span class="tracker-wordmark"><img src="${homeWordmarks[name]}" alt="${esc(name)}"><small>Coming soon</small></span>`:`${marketLogo(name)}<span>${esc(name)}<small>Coming soon</small></span>`;}

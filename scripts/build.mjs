@@ -1,3 +1,4 @@
+import {createHash} from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -39,7 +40,8 @@ const fallback=(route)=>{
  const p=pages[route]; if(!p)return `<main id="main-content"><h1>${esc(route.split('/').filter(Boolean).pop()?.replaceAll('-',' ')||'Numen Network')}</h1><p>Explore Numen Network.</p></main><nav aria-label="Site directory">${navLinks}</nav>`;
  return `<main id="main-content"><article><header><p>${esc(p.eyebrow||'Numen Network')}</p><h1>${esc(p.title)}</h1><p>${esc(p.lead||'')}</p></header>${(p.sections||[]).map(([title,description])=>`<section><h2>${esc(title)}</h2><p>${esc(description)}</p></section>`).join('')}${p.stats?`<dl>${p.stats.map(([value,label])=>`<dt>${esc(label)}</dt><dd>${esc(value)}</dd>`).join('')}</dl>`:''}</article><p><a href="/whitepaper">Technical whitepaper</a></p></main>`;
 };
-let template=read('index.html').replace('/src/main.js','/assets/app.js?v=303').replace('</head>','<link rel="stylesheet" href="/assets/app.css?v=303"/></head>');
+const assetRevision=createHash('sha256').update(js).update(fs.readFileSync(path.join(out,'assets/app.css'))).digest('hex').slice(0,12);
+let template=read('index.html').replace('/src/main.js','/assets/app.js?v=303-'+assetRevision).replace('</head>','<link rel="stylesheet" href="/assets/app.css?v=303-'+assetRevision+'"/></head>');
 const canonicalUrl=route=>'https://numen-network.org'+(route==='/'?'/':route+'/');
 for(const route of routes){
  const p=pages[route];const title=route==='/'?'Numen Network | Proof of Scan Layer 1':`${p?.title|| (route==='/whitepaper'?'Technical Whitepaper':route.split('/').filter(Boolean).pop().replaceAll('-',' '))} | Numen Network`;
