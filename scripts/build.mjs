@@ -12,7 +12,6 @@ const read=f=>fs.readFileSync(path.join(root,f),'utf8');
 // This project uses no external runtime packages.
 let js=['src/pages/shared/navigation.js','src/pages/shared/network.js','src/pages/shared/pages.js']
  .map(f=>read(f).replaceAll(/\bexport\s+(?=const\s)/g,'')).join('\n');
-js+='\n'+read('src/pages/shared/market-trackers.js');
 const roadmapData=JSON.parse(read('src/config/roadmap.json'));
 js+='\nconst roadmapData='+JSON.stringify(roadmapData)+';';
 js+='\nconst pageRegistry = Object.create(null);\n';
